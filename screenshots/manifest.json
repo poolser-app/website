@@ -1,0 +1,62 @@
+{
+  "repository": "https://github.com/poolser-app/native",
+  "revision": "b64c0350f79c95b77283c9814c1899b8a39fb30a",
+  "note": "Rendered by the native apps with fictional demo wallets. Converted to WebP (cwebp -q 86) at the listed width.",
+  "files": {
+    "screenshots/mac-popover-light.webp": {
+      "source": "docs/screenshots/redesign/compact-popover-light.png",
+      "source_sha256": "c5fe5aae590ed349ed2a93069fa966294398ad982debe072dc594652db90e2df",
+      "sha256": "b71652a352050aeae347f8d87396fd821fc1117da81d726a352f44141e41dcaf"
+    },
+    "screenshots/mac-popover-dark.webp": {
+      "source": "docs/screenshots/redesign/compact-popover-dark.png",
+      "source_sha256": "152e1add200ce84e80e371d0ec74c91b9efc846862768fe550ad7856fc76c7c7",
+      "sha256": "5fc5ea2da4ba17915cd80bb61e6d61b5094bf32f6295324442b211be41b7399f"
+    },
+    "screenshots/mac-all-wallets-light.webp": {
+      "source": "docs/screenshots/redesign/all-wallets-light.png",
+      "source_sha256": "aff3b2be7ec5cfe7c382beee92a71d7551ae4845ff2288cea2abc2cc1a5b3860",
+      "sha256": "ef9297607f13ba3ab8f4143ddb120d35d7b7a27727563b80e051f6844c4e33be"
+    },
+    "screenshots/mac-all-wallets-dark.webp": {
+      "source": "docs/screenshots/redesign/all-wallets-dark.png",
+      "source_sha256": "e3a62f33b26de339be644b7dfec17f30af59aebf3bc2bf7da263ffb40aa9079d",
+      "sha256": "781f21a72ea4d67335c96e6afc092f70c1c81d42d8e00ec493f21dd1d873e545"
+    },
+    "screenshots/mac-position-cards-light.webp": {
+      "source": "docs/screenshots/redesign/position-cards-light.png",
+      "source_sha256": "06d318a0fc1e26b9c879a5cb90028abd615c8ad64f4ee21e680492eeeb79ced7",
+      "sha256": "7cad0520ef35d090531716037a5daca918eb8f8c41b998e3d75a754cd152d369"
+    },
+    "screenshots/mac-position-cards-dark.webp": {
+      "source": "docs/screenshots/redesign/position-cards-dark.png",
+      "source_sha256": "2daa8acd5366730f91ee8f10f08d3137b8ef13377e91ad9fc436521827c17a1a",
+      "sha256": "425152c7efed0d129c44029ecb22ace94d1ab17cf2781cb07b4b8bc85c87478a"
+    },
+    "screenshots/mac-widget-medium-light.webp": {
+      "source": "docs/screenshots/redesign/widget-medium-light.png",
+      "source_sha256": "3a2dc79fb739c762d404d73f0ea69821cb2b2ae033e8312670522a506804ce91",
+      "sha256": "f6cbbadf09ce23af15e864c40407d761822d8311634df486e0d81b98669fd982"
+    },
+    "screenshots/mac-widget-medium-dark.webp": {
+      "source": "docs/screenshots/redesign/widget-medium-dark.png",
+      "source_sha256": "c3d5b3199a19b91518e4888da6689608efb88c48d7ed6215e5dd05e78f04e6f0",
+      "sha256": "7f1505bf2094dd3247744946946e8fbac206c82e16a0f2c38675487cd0f40f02"
+    },
+    "screenshots/iphone-all-wallets.webp": {
+      "source": "docs/screenshots/ios/iphone/1-all-wallets.png",
+      "source_sha256": "53689ba9c763de25a727019ae5c5f5634ebe505247b991502b6dfd0e9ce4594c",
+      "sha256": "707ad56feb27f5557b5b253441bfc2b6d7b7981d1a54621f7a592bb1f4bb190e"
+    },
+    "screenshots/iphone-position-cards.webp": {
+      "source": "docs/screenshots/ios/iphone/2-position-cards.png",
+      "source_sha256": "0cbdeb284ed6f04f909b66b33041684d6b9b2db237e01e445e269e30f78d99cd",
+      "sha256": "265be64e27ac037b6b609bef6e5e5a88b1c99057f3eceee833c455511992fc92"
+    },
+    "screenshots/iphone-range-attention-dark.webp": {
+      "source": "docs/screenshots/ios/iphone/3-range-attention-dark.png",
+      "source_sha256": "0ff033a8e82266d81628b28dd41f1805f350d31301a4339c0d4370749e2b8d06",
+      "sha256": "2128c870175870c69f5b2f58e1c009f76c184309cd7304ca699653a6593708ef"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "repository": "https://github.com/poolser-app/brand",
+  "revision": "dc734b0513d7a642bf2bc37f391115e942daa8c7",
+  "files": {
+    "brand/AppLogo.png": {
+      "source": "assets/AppLogo.png",
+      "sha256": "0a1c888a8106cae021c420f8b202c0ec338ce2ddf042e21d809ff3061c56b93e"
+    },
+    "brand/PoolserCharacter.png": {
+      "source": "assets/PoolserCharacter.png",
+      "sha256": "85c1679e2a12914faa1b8f5695eeaf48a0d7eb31904a35f9ec57dd34bcf1abc4"
+    },
+    "brand/favicon-64.png": {
+      "source": "assets/apple/AppIcon.appiconset/icon_default_32x32_2x.png",
+      "sha256": "1afb885b2e814c379771e5f0be0c8c04129097f715d3bbcf0a677e480f97db18"
+    },
+    "brand/apple-touch-icon.png": {
+      "source": "assets/apple/AppIcon.appiconset/icon_default_256x256_1x.png",
+      "sha256": "f936861b745ca6206859e271d63bd371f165944f54774a36e23edb8899f833b7"
+    },
+    "brand/colors.json": {
+      "source": "tokens/colors.json",
+      "sha256": "a643e49808aaf90406523bdd573c59b2fe703936d5ecc477c0fe5a0034e278f5"
+    },
+    "docs/brand/BRAND.md": {
+      "source": "BRAND.md",
+      "sha256": "ef02ff26ad390654282d7d9537039a19c451286b1ae011619f05380829c0cdaf"
+    }
+  },
+  "derived": {
+    "assets/eyes.webp": {
+      "from": "brand/PoolserCharacter.png",
+      "how": "crop 700x416+160+306, mask both eye ellipses (165,208 r165x208; 535,208 r165x208), resize to 350x208; see docs/DESIGN.md",
+      "sha256": "f730f0b5790e3e81b2f2eab47cdaa7deadfc38e876142789e5d45d2c37eaa9ac"
+    },
+    "assets/logo-128.webp": {
+      "from": "brand/AppLogo.png",
+      "how": "resize to 128x128",
+      "sha256": "bc1c1f5c47ddbbbb204071aaa5c160ba8dcba99f7d0b049194ae8a1f953c2d42"
+    }
+  }
+}

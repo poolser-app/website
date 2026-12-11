@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support: Poolser</title>
+  <meta name="description" content="Set up Poolser, fix common Infura and sync messages, and report a problem with the Mac, iPhone or iPad app.">
+  <meta name="theme-color" content="#F5F7F3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10262D" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Poolser">
+  <meta property="og:title" content="Poolser support">
+  <meta property="og:description" content="Setup, troubleshooting and how to report a problem with Poolser.">
+  <meta property="og:image" content="/assets/social-preview.png">
+  <meta property="og:image:alt" content="The Poolser app icon beside the Mac popover showing unclaimed fees, total value and a daily fee chart">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="64x64" href="/brand/favicon-64.png">
+  <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Poolser home"><img src="/assets/logo-128.webp" alt="" width="32" height="32">Poolser</a>
+      <nav class="nav" aria-label="Main">
+        <a href="/#features">Features</a>
+        <a href="/#iphone">iPhone and iPad</a>
+        <a href="/support/" aria-current="page">Support</a>
+        <a href="/privacy/">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <div class="crest" aria-hidden="true">
+      <svg viewBox="0 0 1 1" preserveAspectRatio="none" focusable="false">
+        <defs>
+          <linearGradient id="crest-fill"><stop stop-color="#2E82F0"/><stop offset=".34" stop-color="#30B8A6"/><stop offset=".7" stop-color="#59CC6B"/></linearGradient>
+          <linearGradient id="crest-rim" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".3"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+        </defs>
+        <path fill="url(#crest-fill)" d="M1 0H.75C.57 0 .54 .89 .39 .82C.14 .53 .11 .98 0 .96V0Z"/>
+        <path fill="url(#crest-rim)" d="M1 0H.75C.57 0 .54 .89 .39 .82C.14 .53 .11 .98 0 .96V0Z"/>
+      </svg>
+      <span class="crest-eyes"></span>
+    </div>
+    <div class="wrap prose">
+      <h1>Support</h1>
+      <p class="meta">Help with the Poolser apps for Mac, iPhone and iPad.</p>
+
+      <div class="callout">
+        <p><strong>Report a problem or ask a question</strong> by opening an issue at <a href="https://github.com/poolser-app/native/issues">github.com/poolser-app/native/issues</a>. Include your app version, platform and the message you see. Never post your Infura API key, a recovery phrase or a private key.</p>
+      </div>
+
+      <h2 id="requirements">Requirements</h2>
+      <ul>
+        <li>Mac: macOS 14 (Sonoma) or later. iPhone and iPad: iOS or iPadOS 17 or later, once the mobile app is released.</li>
+        <li>An <a href="https://infura.io">Infura</a> API key.</li>
+        <li>One or more wallet addresses that hold Uniswap v3 or v4 positions.</li>
+        <li>To collect fees on Mac: a browser wallet extension such as MetaMask or Rabby.</li>
+      </ul>
+
+      <h2 id="setup">Set up</h2>
+      <ol>
+        <li>Install Poolser from the <a href="https://apps.apple.com/app/poolser/id6762252798">Mac App Store</a>. It appears in the menu bar.</li>
+        <li>Open Settings from the gear button in the popover, or press <kbd>⌘,</kbd>.</li>
+        <li>Paste your Infura API key. Use the key only, not a full URL. It is saved in the Keychain.</li>
+        <li>Add a wallet address (<code>0x…</code>) and, if you like, a name. Add more wallets the same way.</li>
+        <li>Choose the networks to read, then press <strong>Save &amp; Refresh</strong>. Closing Settings with <kbd>Esc</kbd> discards unsaved changes.</li>
+      </ol>
+      <p>With two or more wallets, swipe left or right in the popover (or press <kbd>⌘←</kbd> and <kbd>⌘→</kbd>) to switch, or use the first page to see all wallets together.</p>
+
+      <h2 id="troubleshooting">Troubleshooting</h2>
+      <dl>
+        <dt>RPC: HTTP 429</dt>
+        <dd>Infura is limiting requests. Poolser backs off automatically. If it keeps happening, increase the refresh interval, avoid repeated manual refreshes or use a higher Infura plan.</dd>
+
+        <dt>v4: bootstrap scan in progress</dt>
+        <dd>Expected on the first sync for wallets with a long history. Poolser scans v4 ownership in chunks, resumes where it stopped and refreshes that chain more often until it catches up.</dd>
+
+        <dt>v4: no Transfer events found for this wallet</dt>
+        <dd>The first scan may not have finished yet, or the RPC provider returned incomplete log history. Let the scan continue, then refresh.</dd>
+
+        <dt>A network turned itself off</dt>
+        <dd>Your Infura project probably cannot access that network yet. Enable it in the Infura dashboard for your key, then turn it back on in Settings.</dd>
+
+        <dt>Prices, logos or pool statistics are missing</dt>
+        <dd>These come from public CoinGecko, DefiLlama and GeckoTerminal services. Poolser shows a value as unavailable rather than guessing; it fills in on a later refresh when the service responds.</dd>
+
+        <dt>Collect does not open my wallet</dt>
+        <dd>Collect opens a temporary page on your Mac in your default browser. Make sure your wallet extension is installed in that browser and unlocked. The page stops working after 15 minutes; start the collect again from Poolser.</dd>
+
+        <dt>Claimed fees look incomplete</dt>
+        <dd>For v3 positions, turn on <em>Settings → Track Claimed Fees</em>. It scans on-chain Collect events, which can take many requests on fast-block chains; results are cached after the first scan.</dd>
+      </dl>
+      <p>On Mac, <strong>Logs</strong> in the popover footer lists every request, retry and error. Copy the relevant lines into an issue after removing anything you consider private.</p>
+
+      <h2 id="more">More</h2>
+      <ul>
+        <li><a href="/privacy/">Privacy policy</a></li>
+        <li><a href="https://github.com/poolser-app/native/blob/main/docs/releases/1.4.md">Release notes for Poolser 1.4</a></li>
+        <li><a href="https://github.com/poolser-app/native#readme">Full feature list and build instructions</a></li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav class="footer-links" aria-label="Footer">
+        <a href="/support/">Support</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="https://github.com/poolser-app/native/blob/main/docs/releases/1.4.md">Release notes</a>
+        <a href="https://github.com/poolser-app/native">Source code</a>
+        <a href="https://github.com/poolser-app/web">Browser app (in development)</a>
+      </nav>
+      <p class="disclaimer">Poolser is an independent hobby project with no affiliation, association or connection to Uniswap Labs or the Uniswap Protocol. "Uniswap" is a trademark of Uniswap Labs.</p>
+    </div>
+  </footer>
+</body>
+</html>
