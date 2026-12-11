@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy policy: Poolser</title>
+  <meta name="description" content="What the Poolser apps for Mac, iPhone and iPad send, to which services, and what stays on your device. No accounts, analytics or tracking.">
+  <meta name="theme-color" content="#F5F7F3" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10262D" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Poolser">
+  <meta property="og:title" content="Poolser privacy policy">
+  <meta property="og:description" content="What the Poolser apps send, to which services, and what stays on your device.">
+  <meta property="og:image" content="/assets/social-preview.png">
+  <meta property="og:image:alt" content="The Poolser app icon beside the Mac popover showing unclaimed fees, total value and a daily fee chart">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="64x64" href="/brand/favicon-64.png">
+  <link rel="apple-touch-icon" href="/brand/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/" aria-label="Poolser home"><img src="/assets/logo-128.webp" alt="" width="32" height="32">Poolser</a>
+      <nav class="nav" aria-label="Main">
+        <a href="/#features">Features</a>
+        <a href="/#iphone">iPhone and iPad</a>
+        <a href="/support/">Support</a>
+        <a href="/privacy/" aria-current="page">Privacy</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="page">
+    <div class="crest" aria-hidden="true">
+      <svg viewBox="0 0 1 1" preserveAspectRatio="none" focusable="false">
+        <defs>
+          <linearGradient id="crest-fill"><stop stop-color="#2E82F0"/><stop offset=".34" stop-color="#30B8A6"/><stop offset=".7" stop-color="#59CC6B"/></linearGradient>
+          <linearGradient id="crest-rim" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".3"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
+        </defs>
+        <path fill="url(#crest-fill)" d="M1 0H.75C.57 0 .54 .89 .39 .82C.14 .53 .11 .98 0 .96V0Z"/>
+        <path fill="url(#crest-rim)" d="M1 0H.75C.57 0 .54 .89 .39 .82C.14 .53 .11 .98 0 .96V0Z"/>
+      </svg>
+      <span class="crest-eyes"></span>
+    </div>
+    <div class="wrap prose">
+      <h1>Privacy policy</h1>
+      <p class="meta">Last updated: December 11, 2026</p>
+
+      <p>Poolser monitors Uniswap v3 and v4 liquidity positions on Mac, iPhone and iPad. Fee collection is available on Mac only. This page covers the native apps and this website.</p>
+
+      <h2 id="collection">Data collection</h2>
+      <p>Poolser's developer does not receive your wallet addresses, API key or portfolio data. There are no user accounts, analytics or tracking. To display positions, the apps send public wallet addresses and chain queries to Infura and request price, icon and pool information from the services below.</p>
+
+      <h2 id="external">What leaves your device</h2>
+      <p>The apps communicate only with these external services:</p>
+      <ul>
+        <li><strong>Infura</strong> (<code>infura.io</code>): RPC requests to read on-chain data using your API key. Your wallet address is included in these requests as part of normal blockchain queries.</li>
+        <li><strong>CoinGecko</strong> (<code>api.coingecko.com</code>, <code>assets.coingecko.com</code>): token USD prices and chain icon images.</li>
+        <li><strong>DefiLlama</strong> (<code>coins.llama.fi</code>, <code>token-icons.llamao.fi</code>): token USD prices as a fallback, and token logo images, looked up by chain and token contract address.</li>
+        <li><strong>GeckoTerminal</strong> (<code>api.geckoterminal.com</code>): pool volume, TVL and yield data.</li>
+      </ul>
+      <p>The iPhone and iPad app only reads portfolio data. No data is submitted to or stored by Poolser's developer.</p>
+
+      <h2 id="collect">Collecting fees on Mac</h2>
+      <p>When you choose <strong>Collect</strong> on a position in the Mac app, Poolser:</p>
+      <ol>
+        <li>Runs the collect as a dry run (<code>eth_call</code>) through Infura, to check it would succeed.</li>
+        <li>Starts a temporary web server on <code>127.0.0.1</code>, reachable only from your Mac, and opens its page in your default browser.</li>
+        <li>The page passes the transaction to your browser wallet (for example MetaMask or Rabby), which asks you to confirm and signs it. The page reports the transaction hash back to Poolser so it can refresh.</li>
+      </ol>
+      <p><strong>Collect all</strong> works the same way for every position on one chain, with one transaction per Uniswap version. Poolser also estimates the network fee (<code>eth_estimateGas</code>, <code>eth_gasPrice</code>) through Infura, and may look up the chain's native token price from the price sources above. When you leave positions out on the page, it sends the chosen position IDs to Poolser on <code>127.0.0.1</code>, which builds and checks the transactions again. If your wallet supports batched calls (EIP-5792), both transactions can go to it as one batch.</p>
+      <p>Poolser never sees or stores your private keys and does not sign anything. The temporary server stops once the transactions are sent or after 15 minutes.</p>
+
+      <h2 id="storage">Local storage</h2>
+      <p>Your saved wallet addresses and names, active address, app settings, daily fee history and cached chain data are stored locally in <code>UserDefaults</code> on the device. Your Infura API key is stored in that device's Keychain. Widgets read a summary of your positions and saved wallet names from a container shared with the app on the same device. Token logos and chain icons are cached locally. This data leaves your device only as needed for the RPC and pricing requests described above.</p>
+
+      <h2 id="website">This website</h2>
+      <p>This website is a set of static pages. It has no accounts, forms, cookies, analytics or tracking, needs no wallet connection or API key, and loads no scripts, fonts or images from other services. Links to the App Store, GitHub and Infura take you to those services, which have their own privacy policies.</p>
+      <p>Like any web server, the service that hosts these pages can record standard request details such as IP address, requested page, time and browser. The hosting service and what it keeps will be named here before the site is published.</p>
+      <p>The browser version of Poolser is in development and is not covered here yet. This policy will describe it before it is published.</p>
+
+      <h2 id="changes">Changes</h2>
+      <p>When the apps or this website change what they send or store, this page is updated and the date above changes. Earlier versions are kept in the <a href="https://github.com/poolser-app/website">website repository</a> and in the apps' <a href="https://github.com/poolser-app/native/blob/main/PRIVACY.md">source repository</a>.</p>
+
+      <h2 id="contact">Contact</h2>
+      <p>For questions, open an issue at <a href="https://github.com/poolser-app/native/issues">github.com/poolser-app/native</a>.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <nav class="footer-links" aria-label="Footer">
+        <a href="/support/">Support</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="https://github.com/poolser-app/native/blob/main/docs/releases/1.4.md">Release notes</a>
+        <a href="https://github.com/poolser-app/native">Source code</a>
+        <a href="https://github.com/poolser-app/web">Browser app (in development)</a>
+      </nav>
+      <p class="disclaimer">Poolser is an independent hobby project with no affiliation, association or connection to Uniswap Labs or the Uniswap Protocol. "Uniswap" is a trademark of Uniswap Labs.</p>
+    </div>
+  </footer>
+</body>
+</html>
