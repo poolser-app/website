@@ -5,7 +5,7 @@ How the public site applies the shared [Poolser brand guide](brand/BRAND.md). Ke
 ## Palette and type
 
 - `assets/site.css` defines the light and dark palettes as custom properties copied from `brand/colors.json` (`popover` → `--canvas`, `card` → `--card`, `primaryText` → `--ink`, `secondaryText` → `--ink-2`, `fees` → `--fees`, `barToday` → `--today`, `inRange`/`outOfRange` tints). Appearance follows `prefers-color-scheme`.
-- Jade marks earnings and supported states; blue marks focus and the "being prepared" status. Muted rose is reserved for attention and is not used for decoration.
+- Jade marks earnings and supported states. Blue marks focus. Muted rose is reserved for attention and is not used for decoration.
 - Headings and figures use `"Avenir Next", Avenir, system-ui, sans-serif` at weight 600 with tabular digits (`.num`). Body text and controls use the system face. Code and addresses use the system monospace stack. No web fonts are downloaded.
 - 8-point spacing, 20 px card corners, hairline borders and capsule buttons.
 
@@ -24,7 +24,7 @@ How the public site applies the shared [Poolser brand guide](brand/BRAND.md). Ke
 ## Content rules
 
 - Screenshots are native captures with fictional wallets. Light captures swap to dark ones through `<picture>` sources where both exist. Every image has alt text that states the figures it shows.
-- Mac availability links to the Mac App Store. The iPhone and iPad app is labelled as being prepared for the App Store until it is published; do not add a store link before then.
+- Mac, iPhone and iPad downloads use the shared App Store listing. Label the download in the mobile section for iPhone and iPad, and keep Mac setup instructions clearly labelled.
 - The browser app is linked as in development until it has a published address.
 - Copy follows the native marketing guide: sentence case, US spelling, no em or en dashes, no exclamation marks, no stock phrases, and only claims the apps implement. `scripts/check.sh` enforces the mechanical parts.
 - Every page keeps the Uniswap non-affiliation statement in the footer.
