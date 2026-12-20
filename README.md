@@ -1,6 +1,6 @@
 # Poolser website
 
-The public product website for Poolser: a landing page, support and privacy. It introduces the Mac app and the upcoming iPhone and iPad app with sanitized native captures, links to the Mac App Store and keeps stable support and privacy routes for App Store metadata. Viewing it requires no wallet connection, API key or portfolio data.
+The public product website for Poolser: a landing page, support and privacy. It introduces the Mac, iPhone and iPad apps with sanitized native captures, links to their shared App Store listing and keeps stable support and privacy routes for App Store metadata. Viewing it requires no wallet connection, API key or portfolio data.
 
 The site is not published yet. Hosting and the final domain are tracked in [poolser-app/.github#2](https://github.com/poolser-app/.github/issues/2) and [website#2](https://github.com/poolser-app/website/issues/2).
 

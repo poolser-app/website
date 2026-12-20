@@ -159,9 +159,6 @@ section { padding-block: 72px; }
 
 .phones { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; max-width: 760px; }
 .phones .shot { border-radius: 28px; }
-.status-pill { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: var(--control); color: var(--ink); margin-bottom: 16px; }
-.status-pill::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--today); }
-.status-pill.live::before { background: var(--in-range); }
 
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .card { background: var(--card); border: 1px solid var(--card-line); border-radius: var(--radius); padding: 24px; }
