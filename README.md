@@ -49,4 +49,4 @@ To adopt a newer brand revision or new native captures, copy the files, update t
 
 - [brand](https://github.com/poolser-app/brand): shared guide, original artwork and color tokens.
 - [native](https://github.com/poolser-app/native): Mac/iPhone/iPad apps, native screenshots and the app privacy policy.
-- [web](https://github.com/poolser-app/web): the browser application, in development.
+- [web](https://github.com/poolser-app/web): the browser application, hosted on Vercel at [app.poolser.app](https://app.poolser.app).

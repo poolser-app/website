@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support: Poolser</title>
-  <meta name="description" content="Set up Poolser, fix common Infura and sync messages, and report a problem with the Mac, iPhone or iPad app.">
+  <meta name="description" content="Set up Poolser, troubleshoot RPC and sync issues, and get help with the web, Mac, iPhone and iPad apps.">
   <meta name="theme-color" content="#F5F7F3" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#10262D" media="(prefers-color-scheme: dark)">
   <meta property="og:type" content="website">
@@ -48,13 +48,27 @@
     </div>
     <div class="wrap prose">
       <h1>Support</h1>
-      <p class="meta">Help with the Poolser apps for Mac, iPhone and iPad.</p>
+      <p class="meta">Help with Poolser on the web, Mac, iPhone and iPad.</p>
 
       <div class="callout">
-        <p><strong>Report a problem or ask a question</strong> by opening an issue at <a href="https://github.com/poolser-app/native/issues">github.com/poolser-app/native/issues</a>. Include your app version, platform and the message you see. Never post your Infura API key, a recovery phrase or a private key.</p>
+        <p><strong>Report a problem or ask a question</strong> by opening a <a href="https://github.com/poolser-app/web/issues">web app issue</a> or a <a href="https://github.com/poolser-app/native/issues">native app issue</a>. Include your browser or app version, operating system and the message you see. GitHub issues are public. Keep API keys, recovery phrases, private keys and private portfolio details out of reports.</p>
       </div>
 
-      <h2 id="requirements">Requirements</h2>
+      <h2 id="web">Set up in your browser</h2>
+      <ol>
+        <li><a href="https://app.poolser.app">Open web app</a>. Choose <strong>Use demo data</strong> to explore with fictional positions, or enter a public wallet address to monitor your own positions.</li>
+        <li>Enter an Infura API key or select <strong>Public RPC</strong>. Choose the networks you want Poolser to read, then select <strong>Save</strong>. Monitoring needs no wallet connection.</li>
+        <li>For fee collection, start from <strong>Collect</strong> and choose <strong>Connect wallet &amp; review</strong> with a compatible browser wallet. Review the transaction before selecting <strong>Confirm in wallet</strong>. Use <strong>Collection status</strong> to check a submission.</li>
+      </ol>
+      <h3>Browser troubleshooting</h3>
+      <ul>
+        <li>If a scan is incomplete or rate limited, leave the page visible and online, and try <strong>Refresh</strong> when the provider is available. If public RPC limits keep interrupting the scan, try your own Infura key.</li>
+        <li>Refreshes and optional browser notifications depend on the app being open and visible. If a browser blocks site storage, settings and scan progress may be lost on reload.</li>
+        <li>In <strong>Settings</strong>, use <strong>Forget API key</strong> to remove the saved key. Clear site data for <code>app.poolser.app</code> in your browser to remove saved wallets, settings, portfolios and scan and fee history data.</li>
+        <li>For a refresh problem, open <strong>Logs</strong> and use <strong>Copy logs</strong> to share the relevant session diagnostics in a web app issue.</li>
+      </ul>
+
+      <h2 id="requirements">Native app requirements</h2>
       <ul>
         <li>Mac: macOS 14 (Sonoma) or later. iPhone and iPad: iOS or iPadOS 17 or later.</li>
         <li>An <a href="https://infura.io">Infura</a> API key.</li>
@@ -74,7 +88,7 @@
       </ol>
       <p>With two or more wallets, swipe left or right in the popover (or press <kbd>⌘←</kbd> and <kbd>⌘→</kbd>) to switch, or use the first page to see all wallets together.</p>
 
-      <h2 id="troubleshooting">Troubleshooting</h2>
+      <h2 id="troubleshooting">Native app troubleshooting</h2>
       <dl>
         <dt>RPC: HTTP 429</dt>
         <dd>Infura is limiting requests. Poolser backs off automatically. If it keeps happening, increase the refresh interval, avoid repeated manual refreshes or use a higher Infura plan.</dd>
@@ -115,7 +129,7 @@
         <a href="/privacy/">Privacy</a>
         <a href="https://github.com/poolser-app/native/blob/main/docs/releases/1.4.md">Release notes</a>
         <a href="https://github.com/poolser-app/native">Source code</a>
-        <a href="https://github.com/poolser-app/web">Browser app (in development)</a>
+        <a href="https://app.poolser.app">Open web app</a>
       </nav>
       <p class="disclaimer">Poolser is an independent hobby project with no affiliation, association or connection to Uniswap Labs or the Uniswap Protocol. "Uniswap" is a trademark of Uniswap Labs.</p>
     </div>

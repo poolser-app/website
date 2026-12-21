@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Privacy policy: Poolser</title>
-  <meta name="description" content="What the Poolser apps for Mac, iPhone and iPad send, to which services, and what stays on your device. No accounts, analytics or tracking.">
+  <meta name="description" content="What the Poolser website, web app and native apps store, and which services receive requests.">
   <meta name="theme-color" content="#F5F7F3" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#10262D" media="(prefers-color-scheme: dark)">
   <meta property="og:type" content="website">
@@ -48,15 +48,15 @@
     </div>
     <div class="wrap prose">
       <h1>Privacy policy</h1>
-      <p class="meta">Last updated: December 20, 2026</p>
+      <p class="meta">Last updated: December 21, 2026</p>
 
-      <p>Poolser monitors Uniswap v3 and v4 liquidity positions on Mac, iPhone and iPad. Fee collection is available on Mac only. This page covers the native apps and this website.</p>
+      <p>This policy covers the Poolser website, the web app and the Mac, iPhone and iPad apps. Poolser monitors Uniswap v3 and v4 liquidity positions. Fee collection is available on Mac and in the web app with a compatible browser wallet.</p>
 
       <h2 id="collection">Data collection</h2>
-      <p>Poolser's developer does not receive your wallet addresses, API key or portfolio data. There are no user accounts, analytics or tracking. To display positions, the apps send public wallet addresses and chain queries to Infura and request price, icon and pool information from the services below.</p>
+      <p>Poolser has no user accounts, analytics or app telemetry. The apps send wallet and portfolio queries directly to RPC providers. They do not send your saved wallets, API key or portfolio data to Poolser's developer. The hosting providers process visit data as described below.</p>
 
-      <h2 id="external">What leaves your device</h2>
-      <p>The apps communicate only with these external services:</p>
+      <h2 id="external">Native app requests</h2>
+      <p>The native apps use these services to display positions:</p>
       <ul>
         <li><strong>Infura</strong> (<code>infura.io</code>): RPC requests to read on-chain data using your API key. Your wallet address is included in these requests as part of normal blockchain queries.</li>
         <li><strong>CoinGecko</strong> (<code>api.coingecko.com</code>, <code>assets.coingecko.com</code>): token USD prices and chain icon images.</li>
@@ -75,19 +75,39 @@
       <p><strong>Collect all</strong> works the same way for every position on one chain, with one transaction per Uniswap version. Poolser also estimates the network fee (<code>eth_estimateGas</code>, <code>eth_gasPrice</code>) through Infura, and may look up the chain's native token price from the price sources above. When you leave positions out on the page, it sends the chosen position IDs to Poolser on <code>127.0.0.1</code>, which builds and checks the transactions again. If your wallet supports batched calls (EIP-5792), both transactions can go to it as one batch.</p>
       <p>Poolser never sees or stores your private keys and does not sign anything. The temporary server stops once the transactions are sent or after 15 minutes.</p>
 
-      <h2 id="storage">Local storage</h2>
+      <h2 id="storage">Native app storage</h2>
       <p>Your saved wallet addresses and names, active address, app settings, daily fee history and cached chain data are stored locally in <code>UserDefaults</code> on the device. Your Infura API key is stored in that device's Keychain. Widgets read a summary of your positions and saved wallet names from a container shared with the app on the same device. Token logos and chain icons are cached locally. This data leaves your device only as needed for the RPC and pricing requests described above.</p>
+
+      <h2 id="web">Web app</h2>
+      <p>The web app at <a href="https://app.poolser.app">app.poolser.app</a> runs in your browser. Monitoring uses public wallet addresses and requires no wallet connection. Demo mode uses fictional data and bundled artwork without sending portfolio requests.</p>
+
+      <h3>Direct requests to providers</h3>
+      <ul>
+        <li><strong>RPC:</strong> The selected provider receives public wallet addresses and blockchain queries, including contract and historical log queries. Infura uses your key in the RPC endpoint URL. If you select Public RPC, the queries go to the public endpoint shown for each enabled network, without your Infura key.</li>
+        <li><strong>Prices and artwork:</strong> CoinGecko and DefiLlama receive chain and token identifiers for price and image requests. Token logos come from <code>token-icons.llamao.fi</code> and network artwork from <code>coin-images.coingecko.com</code>.</li>
+        <li><strong>Pool statistics:</strong> Opening Position details or sorting by Yield (24h) can query GeckoTerminal with the network and public pool identifier. Price, artwork and market requests do not include your wallet address or Infura key.</li>
+      </ul>
+      <p>These providers can see the requests sent to them and handle them under their own privacy policies.</p>
+
+      <h3>Browser storage and notifications</h3>
+      <p>Saved wallet addresses and names, preferences, last available portfolios, scan progress and fee history are kept in local storage for <code>app.poolser.app</code>. There is no account or cloud sync. When you save an Infura key it is stored separately in plain text, readable by scripts on that origin and by anyone with access to your browser profile. <strong>Forget API key</strong> removes the saved key. Clearing site data for <code>app.poolser.app</code> in your browser removes these saved records.</p>
+      <p>Browser notifications are off by default and require your permission. They contain generic range status without wallet or position details. Monitoring stops when the page is hidden or closed. Diagnostic logs stay in page memory until reload unless you copy them. They contain fixed event messages without keys, wallet addresses or portfolio data.</p>
+
+      <h3>Collecting fees on the web</h3>
+      <p>Connecting a browser wallet for collection lets the wallet and its RPC provider receive account, network and transaction data for review, simulation and gas estimation. You confirm signing and submission in the wallet, where your private keys stay. The tab's session storage keeps recent submission records with position identifiers, transaction hashes or batch IDs and status. They can survive a reload in that tab and are removed when its session storage is cleared.</p>
+
+      <h3>Web app hosting</h3>
+      <p>Vercel serves the web app's static files and may process basic request data such as your IP address and approximate location derived from it. Portfolio and price requests go directly from your browser to the providers above. See the <a href="https://vercel.com/legal/privacy-notice">Vercel Privacy Notice</a>.</p>
 
       <h2 id="website">This website</h2>
       <p>This website is a set of static pages. It has no accounts, forms, cookies, analytics or tracking, needs no wallet connection or API key, and loads no scripts, fonts or images from other services. Links to the App Store, GitHub and Infura take you to those services, which have their own privacy policies.</p>
       <p>GitHub Pages hosts this website. GitHub logs and stores visitor IP addresses for security purposes, including for visitors who are signed out. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
-      <p>The browser version of Poolser is in development and is not covered here yet. This policy will describe it before it is published.</p>
 
       <h2 id="changes">Changes</h2>
       <p>When the apps or this website change what they send or store, this page is updated and the date above changes. Earlier versions are kept in the <a href="https://github.com/poolser-app/website">website repository</a> and in the apps' <a href="https://github.com/poolser-app/native/blob/main/PRIVACY.md">source repository</a>.</p>
 
       <h2 id="contact">Contact</h2>
-      <p>For questions, open an issue at <a href="https://github.com/poolser-app/native/issues">github.com/poolser-app/native</a>.</p>
+      <p>For privacy questions, use the relevant <a href="/support/">Poolser support link</a>. GitHub issues are public.</p>
     </div>
   </main>
 
@@ -98,7 +118,7 @@
         <a href="/privacy/">Privacy</a>
         <a href="https://github.com/poolser-app/native/blob/main/docs/releases/1.4.md">Release notes</a>
         <a href="https://github.com/poolser-app/native">Source code</a>
-        <a href="https://github.com/poolser-app/web">Browser app (in development)</a>
+        <a href="https://app.poolser.app">Open web app</a>
       </nav>
       <p class="disclaimer">Poolser is an independent hobby project with no affiliation, association or connection to Uniswap Labs or the Uniswap Protocol. "Uniswap" is a trademark of Uniswap Labs.</p>
     </div>
