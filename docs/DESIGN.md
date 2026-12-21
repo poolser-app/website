@@ -25,7 +25,7 @@ How the public site applies the shared [Poolser brand guide](brand/BRAND.md). Ke
 
 - Screenshots are native captures with fictional wallets. Light captures swap to dark ones through `<picture>` sources where both exist. Every image has alt text that states the figures it shows.
 - Mac, iPhone and iPad downloads use the shared App Store listing. Label the download in the mobile section for iPhone and iPad, and keep Mac setup instructions clearly labelled.
-- The browser app is linked as in development until it has a published address.
+- The landing page pairs the App Store download with a secondary Open web app button. The footer on the landing, support and privacy pages uses the same label and destination at app.poolser.app.
 - Copy follows the native marketing guide: sentence case, US spelling, no em or en dashes, no exclamation marks, no stock phrases, and only claims the apps implement. `scripts/check.sh` enforces the mechanical parts.
 - Every page keeps the Uniswap non-affiliation statement in the footer.
 
