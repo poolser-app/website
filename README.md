@@ -29,7 +29,7 @@ Then open <http://localhost:8080>. Check light and dark appearance, a 320 px wid
 ./scripts/check.sh
 ```
 
-The script verifies the pinned brand copies and native captures against their manifests, local links and anchors, page titles, descriptions and image text, the Uniswap disclaimer on every page, that no page loads third-party resources, and the public copy rules (no em or en dashes, stock phrases or exclamation marks).
+The script verifies the pinned brand copies and native captures against their manifests, local links and anchors, page titles, descriptions, canonical URLs, social preview metadata and image text, the Uniswap disclaimer on every page, that no page loads third-party resources, and the public copy rules (no em or en dashes, stock phrases or exclamation marks).
 
 ## Publish and roll back
 
