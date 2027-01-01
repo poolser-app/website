@@ -75,12 +75,23 @@
       <h2 id="requirements">Native app requirements</h2>
       <ul>
         <li>Mac: macOS 14 (Sonoma) or later. iPhone and iPad: iOS or iPadOS 17 or later.</li>
-        <li>An <a href="https://infura.io">Infura</a> API key.</li>
+        <li>An <a href="https://infura.io">Infura</a> API key. The free plan works: see <a href="#infura-key">how to get a key</a>.</li>
         <li>One or more wallet addresses that hold Uniswap v3 or v4 positions.</li>
         <li>To collect fees on Mac: a browser wallet extension such as MetaMask or Rabby.</li>
       </ul>
 
       <p><a href="https://apps.apple.com/app/poolser/id6762252798">Download Poolser for Mac, iPhone and iPad on the App Store</a>.</p>
+
+      <h2 id="infura-key">Get a free Infura API key</h2>
+      <ol>
+        <li>Sign up at <a href="https://app.infura.io/register">app.infura.io/register</a>.</li>
+        <li>Open the verification email from Infura and click the link in it.</li>
+        <li>In the Infura dashboard, open <strong>My First Key</strong>. Infura creates this key for you.</li>
+        <li>In the <strong>All Endpoints</strong> tab, check that the networks you use are enabled.</li>
+        <li>Copy the API key only, not the whole <code>https://</code> address, and paste it in Poolser.</li>
+      </ol>
+      <p>In the key's <strong>Settings</strong> tab, leave <strong>Require API Key secret for all requests</strong> off. Poolser sends only the API key, not the secret.</p>
+      <p>Poolser is not affiliated with Infura.</p>
 
       <h2 id="setup">Set up on Mac</h2>
       <ol>
@@ -96,6 +107,9 @@
       <dl>
         <dt>RPC: HTTP 429</dt>
         <dd>Infura is limiting requests. Poolser backs off automatically. If it keeps happening, increase the refresh interval, avoid repeated manual refreshes or use a higher Infura plan.</dd>
+
+        <dt>RPC: HTTP 402</dt>
+        <dd>Your Infura key has used its daily credits. Infura resets them at 00:00 UTC.</dd>
 
         <dt>v4: bootstrap scan in progress</dt>
         <dd>Expected on the first sync for wallets with a long history. Poolser scans v4 ownership in chunks, resumes where it stopped and refreshes that chain more often until it catches up.</dd>
